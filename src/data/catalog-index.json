@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalSkills": 184,
-    "portableCount": 141,
-    "webAiCount": 123,
+    "totalSkills": 201,
+    "portableCount": 158,
+    "webAiCount": 136,
     "antigravityOnlyCount": 43,
     "antigravityBuiltinCount": 42,
     "antigravityInstallableCount": 1,
-    "originalsCount": 116,
+    "originalsCount": 133,
     "ecosystemCount": 51,
     "coreCount": 17,
     "totalPlugins": 15,
@@ -215,6 +215,24 @@
       "featured": false
     },
     {
+      "slug": "auto-video-edit",
+      "name": "auto-video-edit",
+      "title": "Auto Video Edit",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": false,
+      "plugin": null,
+      "summaryVi": "Tự động cắt ghép video hướng dẫn YouTube, bản ghi màn hình hai camera, vlog hoặc video ngắn bằng FFmpeg và quy trình biên tập thông minh.",
+      "summaryEn": "Automatically edit long-form YouTube tutorials, dual-camera screen recordings, vlogs, or Shorts from local video folders using FFmpeg and Pillow without heavy NLE software. Use when the user asks to auto-edit…",
+      "fileCount": 6,
+      "packageSizeKb": 29,
+      "zipUrl": "/packages/skills/auto-video-edit.zip",
+      "featured": false
+    },
+    {
       "slug": "bevy-ecs",
       "name": "bevy-ecs",
       "title": "Bevy ECS",
@@ -377,6 +395,24 @@
       "featured": false
     },
     {
+      "slug": "computer-use",
+      "name": "computer-use",
+      "title": "Computer Use",
+      "collection": "originals",
+      "domain": "engineering",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": false,
+      "plugin": null,
+      "summaryVi": "Điều khiển an toàn các ứng dụng máy tính Windows thông qua máy chủ MCP tự động hóa giao diện, chụp màn hình, nhận diện chữ OCR và thao tác chuột phím.",
+      "summaryEn": "Safely operate Windows desktop applications via the dsh-mcp-tools_dsh-wincu MCP server (UI Automation, screenshot, OCR, keyboard/mouse) with strict CLI-first, Accessibility-first, and human-confirmation…",
+      "fileCount": 2,
+      "packageSizeKb": 3,
+      "zipUrl": "/packages/skills/computer-use.zip",
+      "featured": false
+    },
+    {
       "slug": "context-doctor",
       "name": "context-doctor",
       "title": "Context Doctor",
@@ -428,6 +464,60 @@
       "fileCount": 13,
       "packageSizeKb": 25,
       "zipUrl": "/packages/skills/create-game-assets.zip",
+      "featured": false
+    },
+    {
+      "slug": "custom-style-video",
+      "name": "custom-style-video",
+      "title": "Custom Style Video",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Sản xuất video hoạt hình hoàn chỉnh từ 45 giây đến 10 phút kèm ảnh bìa, phụ đề SRT và kịch bản lồng tiếng theo phong cách thị giác tùy chọn.",
+      "summaryEn": "Create complete 45s–10m animated videos (MP4 + thumbnail + SRT + voiceover script) in ANY user-specified visual and editorial style on Gemini Web Tasks mode or local Python+FFmpeg sandboxes. Extracts a target…",
+      "fileCount": 13,
+      "packageSizeKb": 49,
+      "zipUrl": "/packages/skills/custom-style-video.zip",
+      "featured": false
+    },
+    {
+      "slug": "dark-minimal-explainer",
+      "name": "dark-minimal-explainer",
+      "title": "Dark Minimal Explainer",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Tạo video giải thích phong cách tối giản đơn sắc đen-trắng cho video ngắn dọc 9:16 hoặc video chuyên sâu ngang 16:9 kèm ảnh bìa và phụ đề.",
+      "summaryEn": "Create monochrome white-on-black dark-minimalist explainer videos (50–60s Shorts/Reels or 2-minute deep essays, 9:16 or 16:9 MP4 + thumbnail + SRT) in the signature Nghĩa AI / Dan Koe motion-infographic style…",
+      "fileCount": 11,
+      "packageSizeKb": 33,
+      "zipUrl": "/packages/skills/dark-minimal-explainer.zip",
+      "featured": false
+    },
+    {
+      "slug": "deep-style-video",
+      "name": "deep-style-video",
+      "title": "Deep Style Video",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Quy trình dựng video thân thiện với người mới: học nhịp cắt và phong cách biên tập từ video mẫu rồi áp dụng lên cảnh quay thực tế.",
+      "summaryEn": "Simple, beginner- & low-model-friendly video editing pipeline. Learns editing styles from reference videos or web tutorials in plain editor terms, builds an editable CapCut PC Draft (with beat-synced cuts…",
+      "fileCount": 16,
+      "packageSizeKb": 72,
+      "zipUrl": "/packages/skills/deep-style-video.zip",
       "featured": false
     },
     {
@@ -536,6 +626,24 @@
       "fileCount": 25,
       "packageSizeKb": 88,
       "zipUrl": "/packages/skills/ebitengine-game.zip",
+      "featured": false
+    },
+    {
+      "slug": "filmcraft-director",
+      "name": "filmcraft-director",
+      "title": "Filmcraft Director",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": false,
+      "plugin": null,
+      "summaryVi": "Đạo diễn, lắp ghép dòng thời gian, hoàn thiện hiệu ứng, kiểm tra lỗi và xuất video chuyên nghiệp trong FilmCraft Studio qua bảng phân cảnh và MCP.",
+      "summaryEn": "Direct, assemble, polish, QA, and export professional videos in FilmCraft Studio (MCP headless or live bridge + storyboard pipeline + optional Gemini media generation).",
+      "fileCount": 5,
+      "packageSizeKb": 27,
+      "zipUrl": "/packages/skills/filmcraft-director.zip",
       "featured": false
     },
     {
@@ -935,6 +1043,42 @@
       "featured": false
     },
     {
+      "slug": "google-ai-music-producer",
+      "name": "google-ai-music-producer",
+      "title": "Google AI Music Producer",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Sản xuất bài hát và nhạc nền AI trọn gói trên nền tảng web Google như Gemini Web, AI Studio và MusicFX từ ý tưởng đến phối khí.",
+      "summaryEn": "Produces AI songs and music end-to-end on Google web platforms (Gemini Web, Google AI Studio, Google Labs MusicFX/MusicFX DJ via Chrome DevTools MCP or /browser subagent) or Gemini CLI (`gemini-api music`…",
+      "fileCount": 6,
+      "packageSizeKb": 41,
+      "zipUrl": "/packages/skills/google-ai-music-producer.zip",
+      "featured": false
+    },
+    {
+      "slug": "google-flow-filmmaker",
+      "name": "google-flow-filmmaker",
+      "title": "Google Flow Filmmaker",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Điều phối quy trình sản xuất phim AI 6 bước trên Google Flow từ kịch bản, bảng nhân vật, cảnh quay đồng bộ tới dựng bản hoàn chỉnh.",
+      "summaryEn": "Runs an end-to-end AI film production on Google Flow (labs.google/fx/tools/flow) driven by the built-in browser, through 6 gated stages: script intake, script analysis and master plan, prompt-architect…",
+      "fileCount": 5,
+      "packageSizeKb": 24,
+      "zipUrl": "/packages/skills/google-flow-filmmaker.zip",
+      "featured": false
+    },
+    {
       "slug": "grill-with-docs",
       "name": "grill-with-docs",
       "title": "Grill With Docs",
@@ -950,6 +1094,24 @@
       "fileCount": 4,
       "packageSizeKb": 3,
       "zipUrl": "/packages/skills/grill-with-docs.zip",
+      "featured": false
+    },
+    {
+      "slug": "history-map-video",
+      "name": "history-map-video",
+      "title": "History Map Video",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Tạo video hoạt hình bản đồ lịch sử, địa lý, đại dương và khoa học định dạng dọc hoặc ngang hoàn chỉnh kèm phụ đề và lời bình.",
+      "summaryEn": "Create complete 2-minute (or 45s–10m) vertical 9:16 or 16:9 animated history, geography, ocean mystery, and science explainer videos (MP4 + thumbnail + SRT) inside Gemini Web Tasks mode or local Python+FFmpeg…",
+      "fileCount": 11,
+      "packageSizeKb": 36,
+      "zipUrl": "/packages/skills/history-map-video.zip",
       "featured": false
     },
     {
@@ -1205,6 +1367,24 @@
       "featured": false
     },
     {
+      "slug": "phim-ai-director",
+      "name": "phim-ai-director",
+      "title": "Phim AI Director",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Đóng vai Tổng đạo diễn Phim AI điều phối sản xuất phim hoạt hình hoặc bộ prompt tiền kỳ qua quy trình tạo nhân vật, cảnh quay và dựng dòng thời gian.",
+      "summaryEn": "Acts as Master AI Film Director orchestrating end-to-end AI filmmaking or pre-production prompt/workflow packs across Hybrid Colab Pro ComfyUI API and Web/Cloud video models (Veo, Seedance, Kling, LibTV…",
+      "fileCount": 17,
+      "packageSizeKb": 44,
+      "zipUrl": "/packages/skills/phim-ai-director.zip",
+      "featured": false
+    },
+    {
       "slug": "physics-tuning",
       "name": "physics-tuning",
       "title": "Physics Tuning",
@@ -1346,6 +1526,24 @@
       "fileCount": 4,
       "packageSizeKb": 11,
       "zipUrl": "/packages/skills/pygame-core.zip",
+      "featured": false
+    },
+    {
+      "slug": "reverse-engineer-anything",
+      "name": "reverse-engineer-anything",
+      "title": "Reverse Engineer Anything",
+      "collection": "originals",
+      "domain": "engineering",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": false,
+      "plugin": null,
+      "summaryVi": "Kỹ thuật đảo ngược phần mềm native, ứng dụng Electron/JavaScript, phần mềm đóng gói, firmware và xây dựng môi trường phân tích cho tác nhân AI.",
+      "summaryEn": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture…",
+      "fileCount": 10,
+      "packageSizeKb": 89,
+      "zipUrl": "/packages/skills/reverse-engineer-anything.zip",
       "featured": false
     },
     {
@@ -1601,6 +1799,42 @@
       "featured": false
     },
     {
+      "slug": "skill-evolve-qa",
+      "name": "skill-evolve-qa",
+      "title": "Skill Evolve QA",
+      "collection": "originals",
+      "domain": "ai-agents",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Kiểm định chất lượng, đóng băng tạo phẩm, ghi nhật ký chuỗi băm và đánh giá kích hoạt theo quy trình tiến hóa kỹ năng 5 pha.",
+      "summaryEn": "Quality-assurance, artifact freeze, hash-chained run ledger, trigger evaluation scaffolding, and 5-phase skill evolution workflow using Python 3.8+ stdlib only. Use when linting SKILL.md files, freezing…",
+      "fileCount": 5,
+      "packageSizeKb": 20,
+      "zipUrl": "/packages/skills/skill-evolve-qa.zip",
+      "featured": false
+    },
+    {
+      "slug": "srt-translate",
+      "name": "srt-translate",
+      "title": "Srt Translate",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Dịch tệp phụ đề .srt chuẩn xác với chi phí ngữ cảnh và token tối thiểu, giữ nguyên mốc thời gian, định dạng hội thoại và thuật ngữ nhất quán.",
+      "summaryEn": "Translate .srt subtitle files with minimal token/context cost and high translation accuracy. Use when the user asks to translate an .srt subtitle file, strip and reassemble SRT timestamps, preserve subtitle…",
+      "fileCount": 5,
+      "packageSizeKb": 15,
+      "zipUrl": "/packages/skills/srt-translate.zip",
+      "featured": false
+    },
+    {
       "slug": "steam-publish",
       "name": "steam-publish",
       "title": "Steam Publish",
@@ -1616,6 +1850,42 @@
       "fileCount": 4,
       "packageSizeKb": 25,
       "zipUrl": "/packages/skills/steam-publish.zip",
+      "featured": false
+    },
+    {
+      "slug": "supabase",
+      "name": "supabase",
+      "title": "Supabase",
+      "collection": "originals",
+      "domain": "engineering",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Hướng dẫn toàn diện khi làm việc với Supabase: cơ sở dữ liệu Postgres, xác thực người dùng, Edge Functions, Realtime, lưu trữ tệp và tìm kiếm vector.",
+      "summaryEn": "Complete guide for building with Supabase across Database, Authentication, Edge Functions, Realtime subscriptions, Storage buckets, Vector embeddings, and Cron jobs.",
+      "fileCount": 6,
+      "packageSizeKb": 14,
+      "zipUrl": "/packages/skills/supabase.zip",
+      "featured": false
+    },
+    {
+      "slug": "supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "title": "Supabase Postgres Best Practices",
+      "collection": "originals",
+      "domain": "engineering",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Bộ nguyên tắc tối ưu hiệu năng PostgreSQL do đội ngũ Supabase biên soạn: đánh chỉ mục, thiết kế bảng, bảo mật RLS và tối ưu câu truy vấn.",
+      "summaryEn": "Postgres performance, indexing, schema design, Row Level Security (RLS), and query optimization guidelines maintained by Supabase for any PostgreSQL database.",
+      "fileCount": 38,
+      "packageSizeKb": 35,
+      "zipUrl": "/packages/skills/supabase-postgres-best-practices.zip",
       "featured": false
     },
     {
@@ -1994,6 +2264,42 @@
       "fileCount": 3,
       "packageSizeKb": 9,
       "zipUrl": "/packages/skills/unreal-packaging.zip",
+      "featured": false
+    },
+    {
+      "slug": "verified-migration",
+      "name": "verified-migration",
+      "title": "Verified Migration",
+      "collection": "originals",
+      "domain": "engineering",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Điều phối chuyển đổi mã nguồn và dịch vụ độ tin cậy cao với ba vòng xác minh hành vi, đối chiếu điểm kiểm tra và kiểm toán bài kiểm thử.",
+      "summaryEn": "Orchestrates high-assurance code and service migrations using three-loop verification, privacy-preserving checkpoint diff fingerprinting, bounded local self-healing (at most 5 iterations), and strict…",
+      "fileCount": 5,
+      "packageSizeKb": 18,
+      "zipUrl": "/packages/skills/verified-migration.zip",
+      "featured": false
+    },
+    {
+      "slug": "viral-song-remix-studio",
+      "name": "viral-song-remix-studio",
+      "title": "Viral Song Remix Studio",
+      "collection": "originals",
+      "domain": "docs-media",
+      "availability": "portable",
+      "downloadable": true,
+      "antigravityOnly": false,
+      "webAiReady": true,
+      "plugin": null,
+      "summaryVi": "Nghiên cứu bài hát thịnh hành, phân tích nhạc lý, cấu trúc điệp khúc, phối khí và tạo bảng hợp âm hòa âm cho bản phối lại.",
+      "summaryEn": "End-to-end workflow to research viral songs (YouTube, TikTok, Douyin), analyze music theory, full credits, literary allusions, and viral mechanics, design producer/DJ remix blueprints, author…",
+      "fileCount": 4,
+      "packageSizeKb": 14,
+      "zipUrl": "/packages/skills/viral-song-remix-studio.zip",
       "featured": false
     },
     {
@@ -3347,19 +3653,19 @@
         },
         {
           "name": "phim-ai-director",
-          "slug": null
+          "slug": "phim-ai-director"
         },
         {
           "name": "google-flow-filmmaker",
-          "slug": null
+          "slug": "google-flow-filmmaker"
         },
         {
           "name": "filmcraft-director",
-          "slug": null
+          "slug": "filmcraft-director"
         },
         {
           "name": "srt-translate",
-          "slug": null
+          "slug": "srt-translate"
         }
       ],
       "plugins": [
@@ -3390,28 +3696,24 @@
       "whenEn": "Reverse-engineering an existing YouTube or local video, extracting cutting scripts/VFX breakdowns, or editing and restyling local footage.",
       "skills": [
         {
-          "name": "video-deep-analysis",
-          "slug": null
-        },
-        {
           "name": "filmcraft-director",
-          "slug": null
+          "slug": "filmcraft-director"
         },
         {
           "name": "auto-video-edit",
-          "slug": null
+          "slug": "auto-video-edit"
         },
         {
           "name": "custom-style-video",
-          "slug": null
+          "slug": "custom-style-video"
         },
         {
           "name": "deep-style-video",
-          "slug": null
+          "slug": "deep-style-video"
         },
         {
           "name": "srt-translate",
-          "slug": null
+          "slug": "srt-translate"
         }
       ],
       "plugins": [
@@ -3422,12 +3724,12 @@
         "filmcraft-headless"
       ],
       "orderVi": [
-        "Thiết kế & Lập kế hoạch: Bóc tách nhịp dựng, hiệu ứng chuyển cảnh và danh mục VFX bằng video-deep-analysis.",
+        "Thiết kế & Lập kế hoạch: Bóc tách nhịp dựng, hiệu ứng chuyển cảnh và yêu cầu chỉnh sửa từ video mẫu.",
         "Thực thi cốt lõi: Lắp ghép dòng thời gian và áp phong cách bằng filmcraft-director, auto-video-edit hoặc deep-style-video.",
         "Kiểm thử & Xác nhận: Dịch và rà soát phụ đề với srt-translate, kiểm tra khung hình xuất cuối cùng."
       ],
       "orderEn": [
-        "Design/Plan: Dissect reference pacing, transitions, and VFX inventory with video-deep-analysis.",
+        "Design/Plan: Dissect reference pacing, transitions, and editing requirements from the source footage.",
         "Core Execution: Assemble and stylize timeline using filmcraft-director, auto-video-edit, or deep-style-video.",
         "QA/Verify: Translate/verify subtitles with srt-translate and inspect final render frames."
       ]
@@ -3449,11 +3751,11 @@
         },
         {
           "name": "google-ai-music-producer",
-          "slug": null
+          "slug": "google-ai-music-producer"
         },
         {
           "name": "viral-song-remix-studio",
-          "slug": null
+          "slug": "viral-song-remix-studio"
         },
         {
           "name": "gemini-api-cli",
@@ -3486,8 +3788,8 @@
       "whenEn": "Building, tuning, or debugging 2D/3D games, shaders, UI, and headless tests across Godot, Unity, Unreal, or Three.js.",
       "skills": [
         {
-          "name": "gamedev-router",
-          "slug": null
+          "name": "router",
+          "slug": "router"
         },
         {
           "name": "godot-3d-essentials",
@@ -3530,12 +3832,12 @@
         "context7_context7"
       ],
       "orderVi": [
-        "Thiết kế & Lập kế hoạch: Định tuyến đúng engine và thể loại qua gamedev-router, tra cứu API mới qua context7.",
+        "Thiết kế & Lập kế hoạch: Định tuyến đúng engine và thể loại qua router, tra cứu API mới qua context7.",
         "Thực thi cốt lõi: Triển khai cơ chế chơi, shader và HUD bằng bộ kỹ năng chuyên biệt kết hợp game-feel.",
         "Kiểm thử & Xác nhận: Chạy kiểm thử không giao diện (như godot-gdscript-headless-testing) và kiểm tra co giãn giao diện."
       ],
       "orderEn": [
-        "Design/Plan: Route engine and genre requirements via gamedev-router and lookup current APIs via context7.",
+        "Design/Plan: Route engine and genre requirements via router and lookup current APIs via context7.",
         "Core Execution: Implement core mechanics, shaders, and HUD using engine-specific skills + game-feel.",
         "QA/Verify: Run headless engine tests (e.g. godot-gdscript-headless-testing) and UI resize checks."
       ]
@@ -3620,10 +3922,6 @@
           "slug": "using-git-worktrees"
         },
         {
-          "name": "jcode-orchestrator",
-          "slug": null
-        },
-        {
           "name": "dispatching-parallel-agents",
           "slug": "dispatching-parallel-agents"
         },
@@ -3680,7 +3978,7 @@
         },
         {
           "name": "skill-evolve-qa",
-          "slug": null
+          "slug": "skill-evolve-qa"
         },
         {
           "name": "verification-before-completion",
@@ -3722,11 +4020,7 @@
         },
         {
           "name": "verified-migration",
-          "slug": null
-        },
-        {
-          "name": "jcode-orchestrator",
-          "slug": null
+          "slug": "verified-migration"
         },
         {
           "name": "test-driven-development",

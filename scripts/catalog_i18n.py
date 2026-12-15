@@ -18,6 +18,14 @@ SKILL_EN_OVERRIDES: dict[str, str] = {
         "that open directly in the browser, including posters, infographics, landing pages, "
         "charts, cards, banners, and interactive prototypes."
     ),
+    "supabase": (
+        "Complete guide for building with Supabase across Database, Authentication, Edge Functions, "
+        "Realtime subscriptions, Storage buckets, Vector embeddings, and Cron jobs."
+    ),
+    "supabase-postgres-best-practices": (
+        "Postgres performance, indexing, schema design, Row Level Security (RLS), and query "
+        "optimization guidelines maintained by Supabase for any PostgreSQL database."
+    ),
 }
 
 SKILL_VI_MAP: dict[str, str] = {
@@ -204,6 +212,23 @@ SKILL_VI_MAP: dict[str, str] = {
     "swarm-narrator": "Tác nhân theo dõi bảng trao đổi của nhóm swarm và tổng hợp diễn biến chính xác theo thời gian thực.",
     "swarm-pane": "Hướng dẫn điều phối viên ghi bảng tổng quan nhóm làm việc, chia nhóm công việc và dòng thời gian ảnh chụp.",
     "ui-plugin-navigation": "Phát hiện bảng giao diện tiện ích liên quan đến tác vụ hiện tại và tạo nút mở nhanh ngay trong khung chat.",
+    "auto-video-edit": "Tự động cắt ghép video hướng dẫn YouTube, bản ghi màn hình hai camera, vlog hoặc video ngắn bằng FFmpeg và quy trình biên tập thông minh.",
+    "computer-use": "Điều khiển an toàn các ứng dụng máy tính Windows thông qua máy chủ MCP tự động hóa giao diện, chụp màn hình, nhận diện chữ OCR và thao tác chuột phím.",
+    "custom-style-video": "Sản xuất video hoạt hình hoàn chỉnh từ 45 giây đến 10 phút kèm ảnh bìa, phụ đề SRT và kịch bản lồng tiếng theo phong cách thị giác tùy chọn.",
+    "dark-minimal-explainer": "Tạo video giải thích phong cách tối giản đơn sắc đen-trắng cho video ngắn dọc 9:16 hoặc video chuyên sâu ngang 16:9 kèm ảnh bìa và phụ đề.",
+    "deep-style-video": "Quy trình dựng video thân thiện với người mới: học nhịp cắt và phong cách biên tập từ video mẫu rồi áp dụng lên cảnh quay thực tế.",
+    "filmcraft-director": "Đạo diễn, lắp ghép dòng thời gian, hoàn thiện hiệu ứng, kiểm tra lỗi và xuất video chuyên nghiệp trong FilmCraft Studio qua bảng phân cảnh và MCP.",
+    "google-ai-music-producer": "Sản xuất bài hát và nhạc nền AI trọn gói trên nền tảng web Google như Gemini Web, AI Studio và MusicFX từ ý tưởng đến phối khí.",
+    "google-flow-filmmaker": "Điều phối quy trình sản xuất phim AI 6 bước trên Google Flow từ kịch bản, bảng nhân vật, cảnh quay đồng bộ tới dựng bản hoàn chỉnh.",
+    "history-map-video": "Tạo video hoạt hình bản đồ lịch sử, địa lý, đại dương và khoa học định dạng dọc hoặc ngang hoàn chỉnh kèm phụ đề và lời bình.",
+    "phim-ai-director": "Đóng vai Tổng đạo diễn Phim AI điều phối sản xuất phim hoạt hình hoặc bộ prompt tiền kỳ qua quy trình tạo nhân vật, cảnh quay và dựng dòng thời gian.",
+    "reverse-engineer-anything": "Kỹ thuật đảo ngược phần mềm native, ứng dụng Electron/JavaScript, phần mềm đóng gói, firmware và xây dựng môi trường phân tích cho tác nhân AI.",
+    "skill-evolve-qa": "Kiểm định chất lượng, đóng băng tạo phẩm, ghi nhật ký chuỗi băm và đánh giá kích hoạt theo quy trình tiến hóa kỹ năng 5 pha.",
+    "srt-translate": "Dịch tệp phụ đề .srt chuẩn xác với chi phí ngữ cảnh và token tối thiểu, giữ nguyên mốc thời gian, định dạng hội thoại và thuật ngữ nhất quán.",
+    "supabase": "Hướng dẫn toàn diện khi làm việc với Supabase: cơ sở dữ liệu Postgres, xác thực người dùng, Edge Functions, Realtime, lưu trữ tệp và tìm kiếm vector.",
+    "supabase-postgres-best-practices": "Bộ nguyên tắc tối ưu hiệu năng PostgreSQL do đội ngũ Supabase biên soạn: đánh chỉ mục, thiết kế bảng, bảo mật RLS và tối ưu câu truy vấn.",
+    "verified-migration": "Điều phối chuyển đổi mã nguồn và dịch vụ độ tin cậy cao với ba vòng xác minh hành vi, đối chiếu điểm kiểm tra và kiểm toán bài kiểm thử.",
+    "viral-song-remix-studio": "Nghiên cứu bài hát thịnh hành, phân tích nhạc lý, cấu trúc điệp khúc, phối khí và tạo bảng hợp âm hòa âm cho bản phối lại.",
 }
 
 
@@ -259,7 +284,7 @@ STACKS_I18N: dict[str, dict[str, object]] = {
             "title": "Phân tích & Dựng lại Video",
             "when": "Giải mã nhịp cắt và kỹ xảo từ video YouTube hoặc tệp video có sẵn, sau đó dựng lại và chuyển đổi phong cách hình ảnh.",
             "order": [
-                "Thiết kế & Lập kế hoạch: Bóc tách nhịp dựng, hiệu ứng chuyển cảnh và danh mục VFX bằng video-deep-analysis.",
+                "Thiết kế & Lập kế hoạch: Bóc tách nhịp dựng, hiệu ứng chuyển cảnh và yêu cầu chỉnh sửa từ video mẫu.",
                 "Thực thi cốt lõi: Lắp ghép dòng thời gian và áp phong cách bằng filmcraft-director, auto-video-edit hoặc deep-style-video.",
                 "Kiểm thử & Xác nhận: Dịch và rà soát phụ đề với srt-translate, kiểm tra khung hình xuất cuối cùng.",
             ],
@@ -268,7 +293,7 @@ STACKS_I18N: dict[str, dict[str, object]] = {
             "title": "Video Analysis & Edit",
             "when": "Reverse-engineering an existing YouTube or local video, extracting cutting scripts/VFX breakdowns, or editing and restyling local footage.",
             "order": [
-                "Design/Plan: Dissect reference pacing, transitions, and VFX inventory with video-deep-analysis.",
+                "Design/Plan: Dissect reference pacing, transitions, and editing requirements from the source footage.",
                 "Core Execution: Assemble and stylize timeline using filmcraft-director, auto-video-edit, or deep-style-video.",
                 "QA/Verify: Translate/verify subtitles with srt-translate and inspect final render frames.",
             ],
@@ -299,7 +324,7 @@ STACKS_I18N: dict[str, dict[str, object]] = {
             "title": "Quy trình phát triển Game 2D & 3D",
             "when": "Xây dựng, tinh chỉnh hoặc gỡ lỗi trò chơi 2D/3D, shader, giao diện HUD và kiểm thử tự động trên Godot, Unity, Unreal hoặc Three.js.",
             "order": [
-                "Thiết kế & Lập kế hoạch: Định tuyến đúng engine và thể loại qua gamedev-router, tra cứu API mới qua context7.",
+                "Thiết kế & Lập kế hoạch: Định tuyến đúng engine và thể loại qua router, tra cứu API mới qua context7.",
                 "Thực thi cốt lõi: Triển khai cơ chế chơi, shader và HUD bằng bộ kỹ năng chuyên biệt kết hợp game-feel.",
                 "Kiểm thử & Xác nhận: Chạy kiểm thử không giao diện (như godot-gdscript-headless-testing) và kiểm tra co giãn giao diện.",
             ],
@@ -308,7 +333,7 @@ STACKS_I18N: dict[str, dict[str, object]] = {
             "title": "GameDev 3D Pipeline",
             "when": "Building, tuning, or debugging 2D/3D games, shaders, UI, and headless tests across Godot, Unity, Unreal, or Three.js.",
             "order": [
-                "Design/Plan: Route engine and genre requirements via gamedev-router and lookup current APIs via context7.",
+                "Design/Plan: Route engine and genre requirements via router and lookup current APIs via context7.",
                 "Core Execution: Implement core mechanics, shaders, and HUD using engine-specific skills + game-feel.",
                 "QA/Verify: Run headless engine tests (e.g. godot-gdscript-headless-testing) and UI resize checks.",
             ],
@@ -583,6 +608,118 @@ def translate_mcp_tool_vi(tool_name: str, en_summary: str) -> str:
 
 
 CURATED_SKILL_INSIGHTS: dict[str, dict[str, object]] = {
+    "phim-ai-director": {
+        "benefitsVi": [
+            "Điều phối trọn bộ quy trình làm phim AI từ ý tưởng kịch bản đến bảng nhân vật và từng cảnh quay đồng nhất.",
+            "Đi kèm phiên bản chuyên biệt cho Gemini Web và Custom Gems ở tab Bản dùng cho AI Web.",
+            "Tích hợp cổng kiểm soát chi phí và tính nhất quán nhân vật trước khi tạo hàng loạt cảnh video.",
+        ],
+        "benefitsEn": [
+            "Orchestrates end-to-end AI filmmaking from script breakdown to consistent character sheets and multi-shot scenes.",
+            "Includes a dedicated Gemini Web / Custom Gems edition right inside the Web AI tab.",
+            "Enforces continuity checks and budget gates before generating full video batches.",
+        ],
+        "mechanismVi": "Hoạt động như một Tổng đạo diễn chia dự án thành các pha rõ ràng (Phân tích kịch bản -> Tạo hồ sơ nhân vật cố định -> Xuất prompt cảnh quay/Veo/ComfyUI -> Ghép dòng thời gian). Bản AI Web được biên soạn riêng để chạy mượt trên giao diện trình duyệt Gemini.",
+        "mechanismEn": "Operates as a phased AI director (Script breakdown -> Locked character sheets -> Shot-by-shot Veo/ComfyUI prompts -> Timeline assembly), with a dedicated conversational edition tailored for Gemini Web.",
+    },
+    "srt-translate": {
+        "benefitsVi": [
+            "Dịch tệp phụ đề .srt sang tiếng Việt tự nhiên mà không làm lệch mốc thời gian (timecode).",
+            "Tiết kiệm tối đa lượng token nhờ chia lô thông minh và giữ nguyên chỉ số thứ tự dòng.",
+            "Kiểm soát tính nhất quán tên riêng, xưng hô nhân vật và ngắt dòng chuẩn màn hình.",
+        ],
+        "benefitsEn": [
+            "Translates .srt subtitle files accurately while preserving every timecode and index line intact.",
+            "Minimizes context and token overhead via structured batching.",
+            "Maintains character names, pronouns, and clean line-wrapping across episodes.",
+        ],
+        "mechanismVi": "Đọc tệp .srt theo từng cụm hội thoại có ngữ cảnh liền kề, khóa chặt bảng thuật ngữ và xưng hô trước khi dịch, đồng thời kiểm tra định dạng thẻ thời gian ở đầu ra.",
+        "mechanismEn": "Processes .srt blocks in context-preserving batches, locks a glossary of names and tone first, and validates timecode integrity on output.",
+    },
+    "filmcraft-director": {
+        "benefitsVi": [
+            "Đạo diễn và lắp ghép dòng thời gian video tự động trong FilmCraft Studio.",
+            "Tự động kiểm lỗi khoảng trống đen, lệch âm-hình và xuất khung hình kiểm tra chất lượng.",
+            "Kết hợp mượt với máy chủ MCP filmcraft tự xây dựng trên máy.",
+        ],
+        "benefitsEn": [
+            "Assembles, edits, and polishes video timelines inside FilmCraft Studio automatically.",
+            "Lints black gaps, A/V mismatches, and renders preview frames for visual QA.",
+            "Pairs directly with the self-built filmcraft stdio MCP server.",
+        ],
+        "mechanismVi": "Sử dụng bảng phân cảnh có cấu trúc kết hợp bộ lệnh MCP của FilmCraft Studio (project_inspect, timeline_lint, command_batch, render_frame) để dựng và rà soát từng đoạn phim.",
+        "mechanismEn": "Combines structured storyboard plans with FilmCraft Studio MCP commands (project_inspect, timeline_lint, command_batch, render_frame) to assemble and verify cuts.",
+    },
+    "google-ai-music-producer": {
+        "benefitsVi": [
+            "Sản xuất bài hát và nhạc nền hoàn chỉnh từ kịch bản, bản nháp lời hoặc tâm trạng tham chiếu.",
+            "Có sẵn phiên bản riêng dành cho AI Web trong tab Bản dùng cho AI Web.",
+            "Tích hợp quy trình tinh chỉnh lời bài hát, nhịp điệu và kiểm tra chất lượng âm thanh.",
+        ],
+        "benefitsEn": [
+            "Produces full AI songs and background music from scripts, lyric drafts, or mood references.",
+            "Includes a dedicated conversational Web AI edition in the Web AI tab.",
+            "Guides lyric structure, instrumentation tags, and iterative audio QA.",
+        ],
+        "mechanismVi": "Thu thập yêu cầu âm nhạc đa chiều (thể loại, nhịp BPM, nhạc cụ, cảm xúc, cấu trúc đoạn) rồi chuyển hóa thành bộ chỉ dẫn tạo nhạc và lời chuẩn hóa cho từng nền tảng tạo nhạc AI.",
+        "mechanismEn": "Captures multi-dimensional musical specs (genre, BPM, instrumentation, mood, song structure) and outputs calibrated prompts and lyric sheets.",
+    },
+    "google-flow-filmmaker": {
+        "benefitsVi": [
+            "Dẫn dắt trọn vẹn 6 giai đoạn sản xuất phim trên Google Flow từ kịch bản đến ghép cảnh.",
+            "Giữ đồng bộ tạo hình nhân vật và bối cảnh xuyên suốt nhiều phân cảnh nối tiếp.",
+            "Phù hợp cả khi chạy trực tiếp trên web Google Flow lẫn chuẩn bị prompt trước.",
+        ],
+        "benefitsEn": [
+            "Guides 6 gated filmmaking stages on Google Flow from script to multi-shot assembly.",
+            "Preserves character and scene consistency across consecutive shots.",
+            "Works both interactively on Google Flow and for pre-generating prompt sheets.",
+        ],
+        "mechanismVi": "Áp dụng quy trình 6 cổng kiểm soát tuần tự: viết kịch bản phân cảnh, khóa tham chiếu nhân vật, tạo khung hình gốc, sinh chuyển động video và ghép nối kiểm tra liên tục.",
+        "mechanismEn": "Enforces 6 sequential stage gates: shot breakdown, character reference locking, keyframe generation, video motion synthesis, and continuity review.",
+    },
+    "computer-use": {
+        "benefitsVi": [
+            "Điều khiển an toàn ứng dụng Windows và trình duyệt cục bộ bằng máy chủ MCP dsh-wincu.",
+            "Ưu tiên đọc cây phần tử UIA chính xác trước khi dùng tọa độ chuột màn hình.",
+            "Tích hợp rào chắn xác nhận trước các thao tác nhạy cảm hoặc gửi biểu mẫu.",
+        ],
+        "benefitsEn": [
+            "Safely operates native Windows apps and local browsers via the dsh-wincu MCP server.",
+            "Prefers deterministic UIA element inspection before falling back to screen coordinates.",
+            "Applies explicit safety checks before destructive or submission actions.",
+        ],
+        "mechanismVi": "Kết nối qua máy chủ MCP dsh-wincu (có thể tải ở tab MCP tự xây dựng), sử dụng chuỗi thao tác quan sát phần tử -> thực thi hành động -> chụp ảnh xác minh trạng thái sau mỗi bước.",
+        "mechanismEn": "Connects through the dsh-wincu MCP server (downloadable in the Custom MCP tab) using an inspect-act-verify loop over Windows UIA and browser lanes.",
+    },
+    "skill-evolve-qa": {
+        "benefitsVi": [
+            "Kiểm định chất lượng tệp SKILL.md theo quy trình 5 pha trước khi phát hành.",
+            "Đóng băng tạo phẩm, ghi nhật ký kiểm chứng và đánh giá độ chính xác kích hoạt.",
+            "Phát hiện sớm lỗi cấu trúc, mô tả mơ hồ hoặc trùng lặp chỉ dẫn.",
+        ],
+        "benefitsEn": [
+            "Audits SKILL.md quality through a 5-phase evolution workflow before release.",
+            "Freezes test artifacts, logs verifiable runs, and evaluates trigger accuracy.",
+            "Catches malformed frontmatter, vague triggers, or bloated rules early.",
+        ],
+        "mechanismVi": "Chạy kịch bản kiểm tra trên các mẫu tình huống thực tế (trigger positive/negative), ghi nhận kết quả qua nhật ký chuỗi băm và đề xuất tinh gọn câu chữ cho SKILL.md.",
+        "mechanismEn": "Runs positive/negative trigger evals, records outputs in a hash-chained ledger, and refines SKILL.md instructions iteratively.",
+    },
+    "verified-migration": {
+        "benefitsVi": [
+            "Đảm bảo quá trình chuyển đổi mã nguồn sang ngôn ngữ hoặc kiến trúc mới giữ đúng hành vi cũ.",
+            "Ngăn tình trạng làm yếu bài kiểm thử chỉ để ép bản chuyển đổi chạy qua.",
+            "Tách nhỏ công việc theo từng điểm kiểm tra rõ ràng, dễ rà soát lại.",
+        ],
+        "benefitsEn": [
+            "Ensures code and service migrations preserve original behavior with three verification loops.",
+            "Prevents test-weakening anti-patterns during porting.",
+            "Structures migrations into small, auditable checkpoints.",
+        ],
+        "mechanismVi": "Đối chiếu hành vi đầu vào/đầu ra trước và sau khi chuyển đổi qua 3 vòng kiểm chứng, khóa tập kiểm thử gốc làm chuẩn và kiểm tra chéo từng mô-đun hoàn thành.",
+        "mechanismEn": "Locks baseline behavior tests first and enforces three verification loops with checkpoint diff checks across every migrated module.",
+    },
     "swarm": {
         "benefitsVi": [
             "Chia nhỏ tác vụ lớn cho nhiều tác nhân AI xử lý song song trên cùng một bảng trao đổi.",

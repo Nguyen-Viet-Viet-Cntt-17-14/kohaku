@@ -34,6 +34,25 @@ FILMCRAFT_TOOLS_ROOT = pathlib.Path(
     r"D:\dsh\projects\active\filmcraft-studio\tools"
 )
 
+EXTRA_SKILL_ROOTS = [
+    pathlib.Path(
+        r"C:\Users\nguye\.gemini\config\skills_archive\from_config_skills"
+    ),
+    pathlib.Path(
+        r"C:\Users\nguye\.gemini\config\skills_archive\from_user_agents"
+    ),
+    pathlib.Path(r"D:\dsh\projects\active\dsh-agy-kit\skills"),
+]
+
+DEDICATED_WEB_AI_FOLDERS = {
+    "phim-ai-director": "phim-ai-director-web",
+    "google-ai-music-producer": "google-ai-music-producer-web",
+}
+
+STACK_SKILL_ALIASES = {
+    "gamedev-router": "router",
+}
+
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 PACKAGES_SKILLS_DIR = PROJECT_ROOT / "public" / "packages" / "skills"
 PACKAGES_MCPS_DIR = PROJECT_ROOT / "public" / "packages" / "mcps"
@@ -91,10 +110,13 @@ ANTIGRAVITY_BUILTIN_PLUGINS = {
 
 LOCAL_ONLY_PORTABLE_SLUGS = {
     "agent-browser",
+    "auto-video-edit",
     "brand-extract",
     "code-import",
+    "computer-use",
     "context-doctor",
     "dispatching-parallel-agents",
+    "filmcraft-director",
     "finishing-a-development-branch",
     "godot-gdscript-headless-testing",
     "itch-publish",
@@ -102,6 +124,7 @@ LOCAL_ONLY_PORTABLE_SLUGS = {
     "memos",
     "modlens",
     "modsearch",
+    "reverse-engineer-anything",
     "roblox-studio-workflow",
     "steam-publish",
     "subagent-driven-development",
@@ -228,6 +251,31 @@ def classify_domain(skill: dict[str, Any]) -> str:
     plugin = str(skill.get("plugin") or "").lower()
     desc = str(skill.get("positive_description") or skill.get("description") or "").lower()
     blob = f"{name} {source} {plugin} {desc}"
+
+    if name in {
+        "auto-video-edit",
+        "custom-style-video",
+        "dark-minimal-explainer",
+        "deep-style-video",
+        "filmcraft-director",
+        "google-ai-music-producer",
+        "google-flow-filmmaker",
+        "history-map-video",
+        "phim-ai-director",
+        "srt-translate",
+        "viral-song-remix-studio",
+    }:
+        return "docs-media"
+    if name in {"skill-evolve-qa"}:
+        return "ai-agents"
+    if name in {
+        "computer-use",
+        "reverse-engineer-anything",
+        "supabase",
+        "supabase-postgres-best-practices",
+        "verified-migration",
+    }:
+        return "engineering"
 
     if "disciplines/" in source or "other-engines/" in source:
         return "gamedev"
@@ -681,6 +729,59 @@ def main() -> None:
         s for s in (raw_catalog.get("skills") or []) if s.get("active") is not False
     ]
 
+    indexed_names = {
+        str(s.get("norm_name") or s.get("name") or "").lower()
+        for s in active_raw_skills
+    }
+    dedicated_web_dirs: dict[str, pathlib.Path] = {}
+    extra_candidates: dict[str, tuple[int, pathlib.Path]] = {}
+    web_edition_folders = set(DEDICATED_WEB_AI_FOLDERS.values())
+
+    for extra_root in EXTRA_SKILL_ROOTS:
+        if not extra_root.exists():
+            continue
+        for d in sorted(extra_root.iterdir()):
+            skill_md = d / "SKILL.md"
+            if not d.is_dir() or not skill_md.exists():
+                continue
+            low_name = d.name.lower()
+            if low_name in web_edition_folders:
+                prev_web = dedicated_web_dirs.get(low_name)
+                if prev_web is None or skill_md.stat().st_size > (prev_web / "SKILL.md").stat().st_size:
+                    dedicated_web_dirs[low_name] = d
+                continue
+            if low_name in indexed_names:
+                continue
+            sz = skill_md.stat().st_size
+            prev = extra_candidates.get(low_name)
+            if prev is None or sz > prev[0]:
+                extra_candidates[low_name] = (sz, d)
+
+    for low_name in sorted(extra_candidates):
+        _, skill_dir = extra_candidates[low_name]
+        skill_md = skill_dir / "SKILL.md"
+        raw_text = skill_md.read_text(encoding="utf-8", errors="replace")
+        m = re.search(r"description:\s*(.+?)(?:\n[a-z_-]+:|\n---)", raw_text, re.S)
+        desc = (
+            re.sub(r"\s+", " ", m.group(1)).strip().lstrip(">-").strip().strip('"').strip("'")
+            if m
+            else ""
+        )
+        active_raw_skills.append(
+            {
+                "name": skill_dir.name,
+                "norm_name": low_name,
+                "tier": "workspace",
+                "source": "workspace-archive",
+                "plugin": None,
+                "path": str(skill_md),
+                "description": desc,
+                "positive_description": desc,
+                "negative_clauses": [],
+                "active": True,
+            }
+        )
+
     used_slugs: set[str] = set()
     name_to_slug: dict[str, str] = {}
     skill_summaries: list[dict[str, Any]] = []
@@ -743,11 +844,16 @@ def main() -> None:
             )
 
         sanitized_full_md, body_md = split_frontmatter(sanitize_text(raw_md))
-        web_ai_prompt = (
-            build_web_ai_prompt(slug, title, summary_en, body_md)
-            if web_ai_ready
-            else None
-        )
+        web_folder_name = DEDICATED_WEB_AI_FOLDERS.get(slug)
+        if web_ai_ready and web_folder_name and web_folder_name in dedicated_web_dirs:
+            web_md_path = dedicated_web_dirs[web_folder_name] / "SKILL.md"
+            raw_web_md = web_md_path.read_text(encoding="utf-8", errors="replace")
+            _, web_body = split_frontmatter(sanitize_text(raw_web_md))
+            web_ai_prompt = web_body.strip() + "\n"
+        elif web_ai_ready:
+            web_ai_prompt = build_web_ai_prompt(slug, title, summary_en, body_md)
+        else:
+            web_ai_prompt = None
 
         if downloadable:
             zip_kb, manifest = package_skill(
@@ -856,13 +962,20 @@ def main() -> None:
     for raw_stack in raw_stacks.get("stacks") or []:
         stack_id = str(raw_stack.get("id") or "")
         i18n_entry = STACKS_I18N.get(stack_id)
-        stack_skills = [
-            {
-                "name": str(s_name),
-                "slug": name_to_slug.get(str(s_name).lower()),
-            }
-            for s_name in (raw_stack.get("skills") or [])
-        ]
+        stack_skills = []
+        for s_name in raw_stack.get("skills") or []:
+            low_key = str(s_name).lower()
+            lookup_key = STACK_SKILL_ALIASES.get(low_key, low_key)
+            resolved_slug = name_to_slug.get(lookup_key)
+            if not resolved_slug:
+                continue
+            stack_skills.append(
+                {
+                    "name": resolved_slug if low_key in STACK_SKILL_ALIASES else str(s_name),
+                    "slug": resolved_slug,
+                }
+            )
+        assert all(item["slug"] for item in stack_skills), f"Null slug in stack {stack_id}"
         vi_data = (i18n_entry or {}).get("vi", {}) if i18n_entry else {}
         en_data = (i18n_entry or {}).get("en", {}) if i18n_entry else {}
 
