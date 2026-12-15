@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "filmcraft": {
+      "command": "python",
+      "args": [
+        "<PATH_TO_FILMCRAFT>/tools/fcs.py",
+        "mcp",
+        "--mode",
+        "bridge"
+      ]
+    }
+  }
+}

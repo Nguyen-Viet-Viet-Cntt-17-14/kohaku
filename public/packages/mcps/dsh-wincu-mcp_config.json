@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dsh-wincu": {
+      "command": "node",
+      "args": [
+        "<PATH_TO_DSH_WINCU>/mcp/server.mjs"
+      ]
+    }
+  }
+}
