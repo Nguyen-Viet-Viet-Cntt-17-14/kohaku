@@ -47,6 +47,7 @@ EXTRA_SKILL_ROOTS = [
 DEDICATED_WEB_AI_FOLDERS = {
     "phim-ai-director": "phim-ai-director-web",
     "google-ai-music-producer": "google-ai-music-producer-web",
+    "capcut-srt-export": "capcut-srt-export-web",
 }
 
 STACK_SKILL_ALIASES = {
@@ -169,6 +170,7 @@ UPPERCASE_ACRONYMS = {
     "js": "JS",
     "qa": "QA",
     "md": "MD",
+    "srt": "SRT",
 }
 
 FEATURED_SLUGS = {

@@ -26,6 +26,12 @@ SKILL_EN_OVERRIDES: dict[str, str] = {
         "Postgres performance, indexing, schema design, Row Level Security (RLS), and query "
         "optimization guidelines maintained by Supabase for any PostgreSQL database."
     ),
+    "capcut-srt-export": (
+        "Extract and convert CapCut / Jianying local project draft subtitles (draft_content.json "
+        "or draft_info.json) into clean .srt, .txt, plain-text transcripts, or .vtt files, with "
+        "two-layer JSON parsing, legacy XML fallback, bilingual track splitting, filler cleanup, "
+        "and encrypted draft diagnostics."
+    ),
 }
 
 SKILL_VI_MAP: dict[str, str] = {
@@ -229,6 +235,7 @@ SKILL_VI_MAP: dict[str, str] = {
     "supabase-postgres-best-practices": "Bộ nguyên tắc tối ưu hiệu năng PostgreSQL do đội ngũ Supabase biên soạn: đánh chỉ mục, thiết kế bảng, bảo mật RLS và tối ưu câu truy vấn.",
     "verified-migration": "Điều phối chuyển đổi mã nguồn và dịch vụ độ tin cậy cao với ba vòng xác minh hành vi, đối chiếu điểm kiểm tra và kiểm toán bài kiểm thử.",
     "viral-song-remix-studio": "Nghiên cứu bài hát thịnh hành, phân tích nhạc lý, cấu trúc điệp khúc, phối khí và tạo bảng hợp âm hòa âm cho bản phối lại.",
+    "capcut-srt-export": "Trích xuất và chuyển đổi phụ đề từ tệp dự án CapCut / Jianying (draft_content.json, draft_info.json) sang .srt, .txt, văn bản thuần hoặc .vtt với giải mã JSON hai lớp, tách track song ngữ, lọc từ đệm an toàn và chẩn đoán tệp mã hóa.",
 }
 
 
